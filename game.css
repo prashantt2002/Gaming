@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;600&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #070414;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 10, 40, 0.55);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 62, 201, 0.2);
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    color: #ff3ec9;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ddd;
+    font-size: 14px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #ff3ec9;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #ff3ec9;
+    padding: 8px 18px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.login-btn:hover {
+    background: #fa0404;
+    box-shadow: 0 0 15px #fd0303;
+}
+
+
+.hero {
+    height: 100vh;
+    background: url("gamingimage.avif") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+    );
+}
+
+.hero-content {
+    position: relative;
+    max-width: 600px;
+}
+
+.tagline {
+    color: #ff3ec9;
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 80px;
+    margin: 15px 0;
+}
+
+.hero-content h1 span {
+    color: #ff3ec9;
+    text-shadow: 0 0 20px #ff3ec9;
+}
+
+.hero-content p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 34px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: linear-gradient(45deg, #ff3ec9, #07eaf1);
+    color: #180404;
+    box-shadow: 0 0 25px rgba(255, 62, 201, 0.6);
+    border-radius: 5px;
+}
+
+.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 40px rgba(255, 62, 201, 0.9);
+}
+
+.ghost {
+    border: 1px solid #fff;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.ghost:hover {
+    background: #ffffff;
+    color: #000;
+}

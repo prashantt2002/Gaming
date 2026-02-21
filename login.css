@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #000;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  background-image: url("black-background-with-red-glowing-low-poly-mesh_1017-20215.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  position: relative;
+  z-index: 10;
+  width: 360px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 0 30px #00ffe7;
+  text-align: center;
+  animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    box-shadow: 0 0 20px #f7f5f5;
+  }
+  to {
+    box-shadow: 0 0 40px #fa0303;
+  }
+}
+
+.login-box h2 {
+  color: #ff0000;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #ff1100;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+.input-box label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  color: #aaa;
+  transition: 0.4s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+  top: -15px;
+  font-size: 12px;
+  color: #ff0800;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: linear-gradient(90deg, #ff2600, #ecedf0);
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  box-shadow: 0 0 25px #ff2600;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.login{
+  text-decoration: none;
+  color: rgb(97, 1, 1);
+}
+.register {
+  margin-top: 20px;
+  color: #dacbcb;
+  font-size: 14px;
+}
+
+.register a {
+  color: #ff0000;
+  text-decoration: none;
+}
